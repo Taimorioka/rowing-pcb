@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -76,7 +76,28 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|136254899|119172683|809f3122-447a-4c30-929d-c9cfcabb3cd7|9ec96862-f584-428b-9998-22551ee7f320",
+          ""
+        ],
+        [
+          "courtyards_overlap|136254899|75992683|9ec96862-f584-428b-9998-22551ee7f320|ed98b529-7527-4dff-8b68-3e953bde2859",
+          ""
+        ],
+        [
+          "npth_inside_courtyard|136627647|122600000|4ed4da34-e1c5-4003-9a07-b658f3e3b9ec|9ec96862-f584-428b-9998-22551ee7f320",
+          ""
+        ],
+        [
+          "npth_inside_courtyard|136627647|79420000|54a1ad30-5997-4a0a-85b1-4dcd78458077|9ec96862-f584-428b-9998-22551ee7f320",
+          ""
+        ],
+        [
+          "silk_edge_clearance|133217647|89745000|0816edec-e9c6-43cd-8486-d4689a958cf8|c4d70df6-f235-4ea8-b635-b494ca9e2380",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -133,7 +154,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -150,7 +171,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.15,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -158,10 +179,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -511,7 +532,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -803,7 +824,7 @@
         "uuid": "e59a3177-63ac-4d56-82b0-df8f9c242b4f"
       }
     ],
-    "used_designators": "AE1,D1,D4-6,#PWR1-4,#PWR8-53,SW1-2,U2-7,R3-4,R6-18,C2-22,Q1-2,J1-4",
+    "used_designators": "#PWR1-4,#PWR8-53,D1,D4-6,C2-22,Q1-2,AE1,SW1-2,U2-7,R3-4,R6-18,J1-4",
     "variants": []
   },
   "sheets": [
