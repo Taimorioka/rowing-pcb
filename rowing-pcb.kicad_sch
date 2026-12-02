@@ -15165,7 +15165,6 @@
 	(symbol
 		(lib_id "TPS61023DRLR:TPS61023DRLR")
 		(at 205.74 241.3 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
