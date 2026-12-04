@@ -122,22 +122,6 @@
           ""
         ],
         [
-          "items_not_allowed|136627647|122600000|4ed4da34-e1c5-4003-9a07-b658f3e3b9ec|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "items_not_allowed|136627647|79420000|54a1ad30-5997-4a0a-85b1-4dcd78458077|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "items_not_allowed|136627647|79420000|ed98b529-7527-4dff-8b68-3e953bde2859|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "items_not_allowed|139367647|120947002|809f3122-447a-4c30-929d-c9cfcabb3cd7|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "npth_inside_courtyard|136627647|122600000|4ed4da34-e1c5-4003-9a07-b658f3e3b9ec|9ec96862-f584-428b-9998-22551ee7f320",
           ""
         ],
@@ -841,7 +825,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
