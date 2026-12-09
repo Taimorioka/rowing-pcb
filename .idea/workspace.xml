@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6ef249af-9520-47ae-b620-7f8dc4b4bd83" name="Changes" comment="Merge remote-tracking branch 'origin/main'" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Tai Morioka &lt;thetaimorioka@gmail.com&gt;" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Taimorioka&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Taimorioka/rowing-pcb.git&quot;,
+    &quot;accountId&quot;: &quot;a49b853c-08f6-4eff-96b1-ab898d03ad7a&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3HCxoXYfHdfxsaz9KeSMyUqPvLV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6ef249af-9520-47ae-b620-7f8dc4b4bd83" name="Changes" comment="" />
+      <created>1785386026716</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785386026716</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1785386154810</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785386154810</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Started project, coming back with changes soon.">
+      <option name="closed" value="true" />
+      <created>1785389577450</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1785389577450</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Going to bed.">
+      <option name="closed" value="true" />
+      <created>1785403734812</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1785403734812</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Taking a break">
+      <option name="closed" value="true" />
+      <created>1785472526847</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1785472526847</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Did more work">
+      <option name="closed" value="true" />
+      <created>1785474472203</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1785474472203</updated>
+    </task>
+    <task id="LOCAL-00006" summary="I should really figure out how pull-up resistors work">
+      <option name="closed" value="true" />
+      <created>1785537532491</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1785537532491</updated>
+    </task>
+    <task id="LOCAL-00007" summary="label">
+      <option name="closed" value="true" />
+      <created>1785553348427</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1785553348427</updated>
+    </task>
+    <task id="LOCAL-00008" summary="bed">
+      <option name="closed" value="true" />
+      <created>1794294861145</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1794294861145</updated>
+    </task>
+    <task id="LOCAL-00009" summary="nice">
+      <option name="closed" value="true" />
+      <created>1794816188600</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1794816188600</updated>
+    </task>
+    <task id="LOCAL-00010" summary="scematic started">
+      <option name="closed" value="true" />
+      <created>1794819353276</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1794819353276</updated>
+    </task>
+    <task id="LOCAL-00011" summary="schematic being worked on">
+      <option name="closed" value="true" />
+      <created>1794879852497</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1794879852497</updated>
+    </task>
+    <task id="LOCAL-00012" summary="schematic being worked on more">
+      <option name="closed" value="true" />
+      <created>1794893103713</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1794893103713</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Finished PCB aside from major issues">
+      <option name="closed" value="true" />
+      <created>1794900233621</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1794900233621</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Final DRC Issues fixed">
+      <option name="closed" value="true" />
+      <created>1795325816414</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1795325816414</updated>
+    </task>
+    <task id="LOCAL-00015" summary="New revision, pre-wiring check">
+      <option name="closed" value="true" />
+      <created>1795415722143</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1795415722143</updated>
+    </task>
+    <task id="LOCAL-00016" summary="before I make large problems">
+      <option name="closed" value="true" />
+      <created>1795482374292</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1795482374292</updated>
+    </task>
+    <task id="LOCAL-00017" summary="separate outputs">
+      <option name="closed" value="true" />
+      <created>1795934623303</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1795934623303</updated>
+    </task>
+    <task id="LOCAL-00018" summary="finish routing, DRC has about 150 errors still">
+      <option name="closed" value="true" />
+      <created>1795939572302</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1795939572302</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Fix all errors in DRC, redo silkscreen">
+      <option name="closed" value="true" />
+      <created>1796195225964</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796195225964</updated>
+    </task>
+    <task id="LOCAL-00020" summary="Fix all errors in DRC, redo silkscreen">
+      <option name="closed" value="true" />
+      <created>1796195263877</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1796195263877</updated>
+    </task>
+    <task id="LOCAL-00021" summary="Merge remote-tracking branch 'origin/main'">
+      <option name="closed" value="true" />
+      <created>1796793783414</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796793783414</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <MESSAGE value="Started project, coming back with changes soon." />
+    <MESSAGE value="Going to bed." />
+    <MESSAGE value="Taking a break" />
+    <MESSAGE value="Did more work" />
+    <MESSAGE value="I should really figure out how pull-up resistors work" />
+    <MESSAGE value="label" />
+    <MESSAGE value="bed" />
+    <MESSAGE value="nice" />
+    <MESSAGE value="scematic started" />
+    <MESSAGE value="schematic being worked on" />
+    <MESSAGE value="schematic being worked on more" />
+    <MESSAGE value="Finished PCB aside from major issues" />
+    <MESSAGE value="Final DRC Issues fixed" />
+    <MESSAGE value="New revision, pre-wiring check" />
+    <MESSAGE value="before I make large problems" />
+    <MESSAGE value="separate outputs" />
+    <MESSAGE value="finish routing, DRC has about 150 errors still" />
+    <MESSAGE value="Fix all errors in DRC, redo silkscreen" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/main'" />
+    <option name="LAST_COMMIT_MESSAGE" value="Merge remote-tracking branch 'origin/main'" />
+  </component>
+</project>

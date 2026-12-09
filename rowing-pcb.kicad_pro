@@ -707,7 +707,7 @@
         },
         {
           "group_by": false,
-          "label": "Manufacturer",
+          "label": "MANUFACTURER",
           "name": "Manufacturer",
           "show": false
         },
@@ -812,12 +812,6 @@
           "label": "SNAPEDA_PACKAGE_ID",
           "name": "SNAPEDA_PACKAGE_ID",
           "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER",
-          "name": "MANUFACTURER",
-          "show": false
         }
       ],
       "filter_string": "",
@@ -868,7 +862,7 @@
         "uuid": "e59a3177-63ac-4d56-82b0-df8f9c242b4f"
       }
     ],
-    "used_designators": "AE1,SW1-2,D1,D4-6,C2-22,#PWR1-4,#PWR8-53,Q1-2,U2-7,R3-4,R6-18,J1-4",
+    "used_designators": "AE1,D1,D4-6,#PWR1-4,#PWR8-53,SW1-2,C2-22,Q1-2,U2-7,R3-4,R6-18,J1-4",
     "variants": []
   },
   "sheets": [
