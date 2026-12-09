@@ -9335,17 +9335,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 186.69 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 186.69 265.43 0)
 			(hide yes)
@@ -9483,17 +9472,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 81.28 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 81.28 241.3 0)
 			(hide yes)
@@ -9621,17 +9599,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 114.3 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 114.3 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9855,17 +9822,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 82.55 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 82.55 90)
 			(hide yes)
@@ -9993,17 +9949,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 170.18 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 170.18 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -10151,17 +10096,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 274.32 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 274.32 132.08 0)
 			(hide yes)
@@ -10290,17 +10224,6 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 194.31 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 194.31 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10604,17 +10527,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 43.18 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 43.18 106.68 0)
 			(hide yes)
@@ -10827,17 +10739,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 146.05 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 146.05 146.05 0)
 			(hide yes)
@@ -11045,17 +10946,6 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 39.37 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 39.37 185.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11278,17 +11168,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 50.8 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 50.8 246.38 0)
 			(hide yes)
@@ -11469,17 +11348,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 46.99 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 46.99 90)
 			(hide yes)
@@ -11607,17 +11475,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 222.25 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 222.25 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -11844,17 +11701,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 45.72 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 45.72 157.48 0)
 			(hide yes)
@@ -11981,17 +11827,6 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 189.23 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 189.23 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12370,17 +12205,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 137.16 146.05 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 137.16 146.05 90)
 			(hide yes)
@@ -12653,17 +12477,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 91.44 90)
 			(hide yes)
@@ -12869,17 +12682,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 251.46 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13633,17 +13435,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 135.89 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 135.89 194.31 0)
 			(hide yes)
@@ -13771,17 +13562,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 43.18 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 43.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -14075,17 +13855,6 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 194.31 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 194.31 143.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14833,17 +14602,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 43.18 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 43.18 77.47 0)
 			(hide yes)
@@ -15212,17 +14970,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 58.42 148.59 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 58.42 148.59 90)
 			(hide yes)
@@ -15527,18 +15274,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 205.74 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "MPN" "TPS61023DRLR"
 			(at 205.74 241.3 0)
 			(hide yes)
@@ -15803,17 +15538,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 123.19 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 123.19 194.31 0)
 			(hide yes)
@@ -16030,17 +15754,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 33.02 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 33.02 157.48 0)
 			(hide yes)
@@ -16169,17 +15882,6 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 191.77 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 191.77 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -16333,17 +16035,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 262.89 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 262.89 132.08 0)
 			(hide yes)
@@ -16469,17 +16160,6 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket"
-			(at 236.22 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 236.22 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16715,17 +16395,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 71.12 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 71.12 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -17080,17 +16749,6 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 45.72 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 45.72 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17840,17 +17498,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 242.57 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 242.57 171.45 0)
 			(hide yes)
@@ -18319,17 +17966,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 137.16 156.21 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 137.16 156.21 90)
 			(hide yes)
@@ -18536,17 +18172,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 72.39 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -19456,17 +19081,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 78.74 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 78.74 95.25 0)
 			(hide yes)
@@ -19630,17 +19244,6 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 213.36 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 213.36 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -20393,17 +19996,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 143.51 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 143.51 90.17 0)
 			(hide yes)
@@ -20542,17 +20134,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 104.14 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 104.14 196.85 0)
 			(hide yes)
@@ -20679,17 +20260,6 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 189.23 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 189.23 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20912,17 +20482,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 38.1 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 38.1 90)
 			(hide yes)
@@ -21050,17 +20609,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 203.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
 			(at 203.2 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -21440,17 +20988,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 100.33 90)
 			(hide yes)
@@ -21577,18 +21114,6 @@
 			)
 		)
 		(property "Description" "1-cell, 1-A stand-alone linear battery charger with power path and solar input support"
-			(at 140.97 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
 			(at 140.97 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -21840,17 +21365,6 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 78.74 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 78.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22210,17 +21724,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 189.23 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 189.23 64.77 90)
 			(hide yes)
@@ -22350,17 +21853,6 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 54.61 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 54.61 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22723,17 +22215,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 33.02 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 33.02 191.77 0)
 			(hide yes)
@@ -23027,17 +22508,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 125.73 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description_1" ""
 			(at 125.73 90.17 0)
 			(hide yes)
@@ -23167,17 +22637,6 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 67.31 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 67.31 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

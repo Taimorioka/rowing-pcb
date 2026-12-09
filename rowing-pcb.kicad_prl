@@ -13,7 +13,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.15000000596046448
+      "zones": 0.12999999523162842
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffdf",
     "zone_display_mode": 0
   },
   "git": {
@@ -99,11 +99,11 @@
       162,
       147,
       91,
+      67,
+      91,
+      91,
+      91,
       71,
-      91,
-      91,
-      91,
-      74,
       91,
       91,
       91,
